@@ -10,7 +10,8 @@ For more information, see [Px Proxy](https://github.com/genotrance/px).
 
 ### AI-assisted installation
 
-> !!! info AI-assisted Px Proxy setup using skill [install-pxproxy](ai.md#install-pxproxy).
+!!! info
+    AI-assisted Px Proxy setup using skill [install-pxproxy](ai.md#install-pxproxy).
 
 ### Manual Installation
 
@@ -28,11 +29,13 @@ For more information, see [Px Proxy](https://github.com/genotrance/px).
 
 6. Run `px-start.bat` manually before starting your **App Build Environment (QEMU VM)**. Alternatively, you can install Px Proxy as a Windows service. Follow the instructions in [AI Agents setup](ai.md).
 
-> !!! important
-> Px Proxy provides HTTP and HTTPS access through the default port **3128**. If this port is already in use on the host, you can change it in `px.ini`. You must also change the port in the VM. See [Setup a QEMU VM](setup_qemu_ubuntu.md) and [Setup a VirtualBox VM](setup_windows_virtualbox_ubuntu.md).
+!!! important
+    Px Proxy provides HTTP and HTTPS access through the default port **3128**. If this port is already in use on the host, you can change it in `px.ini`. You must also change the port in the VM. See [Setup a QEMU VM](setup_qemu_ubuntu.md) and [Setup a VirtualBox VM](setup_windows_virtualbox_ubuntu.md).
 
 ## Details: Proxy configuration on the App Build Environment (QEMU VM)
-!!! info If you create the App Build Environment (QEMU VM) with option **Use HTTP and HTTPS proxy on localhost:3128**, the proxy configuration is set up automatically.
+
+!!! info 
+    If you create the App Build Environment (QEMU VM) with option **Use HTTP and HTTPS proxy on localhost:3128**, the proxy configuration is set up automatically.
 
 The address `10.0.2.2` is the host computer's IP address from the VM's point of view. See also [QEMU Virtual Machine Networking](setup_qemu_ubuntu.md#qemu-virtual-machine-networking).
 

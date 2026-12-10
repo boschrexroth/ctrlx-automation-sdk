@@ -84,7 +84,8 @@ Here you have to install them manually:
 
     sudo apt-get install -y zip unzip ...
 
-> !!! important: Install ALL listed packages.
+!!! important
+    Install ALL listed packages.
 
 ## Install the ctrlX AUTOMATION SDK
 

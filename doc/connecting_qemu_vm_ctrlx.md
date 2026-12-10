@@ -38,8 +38,8 @@ Like the **App Build Environment**, a ctrlX CORE<sup>virtual</sup> can be connec
 
 In the image above, port 12345 is used for C++ remote debugging. This port must also be configured for forwarding in ctrlX WORKS.
 
-> !!! important
-> If port 8443 on the host computer is forwarded to the default HTTPS port 443 on the ctrlX CORE, add `sslport=8443` to the TCP connection string.
+!!! important
+    If port 8443 on the host computer is forwarded to the default HTTPS port 443 on the ctrlX CORE, add `sslport=8443` to the TCP connection string.
 
 The connection string then ends with **?sslport=8443**:
 

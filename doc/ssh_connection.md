@@ -37,7 +37,8 @@ Port 22 is the default port for SSH connections. If you are connecting to a VM t
 * scp -__P__ 10022 ...
 * ssh-copy-id -p 10022 ...
 
-> !!! important: for scp, the option is uppercase P.
+!!! important
+    For scp, the option is uppercase P.
 
 ## Git Bash for Windows Hosts
 
