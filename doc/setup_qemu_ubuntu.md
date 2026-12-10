@@ -16,10 +16,9 @@ This is the recommended setup:
 
 Download and install the latest version of QEMU for Windows from [https://qemu.weilnetz.de/w64/](https://qemu.weilnetz.de/w64/).
 
->!!! important
-> Add the QEMU installation folder to the system PATH environment variable.
->
-> See [How do I set or change the PATH system variable?](https://www.java.com/en/download/help/path.html)
+!!! important
+    Add the QEMU installation folder to the system PATH environment variable.
+    See [How do I set or change the PATH system variable?](https://www.java.com/en/download/help/path.html)
 
 ### Install Windows Hypervisor Platform
 
@@ -93,7 +92,8 @@ To forward additional ports, such as **502 (Modbus)**, extend the line as follow
 
     -netdev user,id=eth0,hostfwd=tcp::10022-:22,hostfwd=tcp::502-:502
 
-> !!! Important: From the host computer, you can connect to the VM over SSH using **127.0.0.1:10022**.
+!!! important 
+    From the host computer, you can connect to the VM over SSH using **127.0.0.1:10022**.
 
 For the first connection in Visual Studio Code, enter **ssh -p 10022 boschrexroth@127.0.0.1**. The password is **boschrexroth**.
 
@@ -107,7 +107,8 @@ It is important to shut down the **QEMU VM** correctly. Use the VM console and r
 
 QEMU creates a virtual network between the host operating system and the Virtual Machine.
 
-> !!! important: This virtual network is visible only to the Virtual Machine, not to the host operating system.
+!!! important
+    This virtual network is visible only to the Virtual Machine, not to the host operating system.
 
 QEMU also provides a gateway, a DNS server, and an optional SMB server for the VM.
 

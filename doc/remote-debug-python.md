@@ -29,7 +29,8 @@ Debugging is based on SSH, so SSH should be set up between the debugger client o
 
 For this kind of authorization a private / public key pair is generated. The private key is stored into a file kept secret on your host computer. The content of the public key is appended to the file ~/.ssh/authorized_keys in your home directory of the ctrlX CORE (remote computer).
 
-> !!! important: You need an account with root rights and a home directory on the ctrlX CORE.
+!!! important
+    You need an account with root rights and a home directory on the ctrlX CORE.
 
 Creating the key pair and the installation both on the host computer and on the ctrlX CORE (remote computer) is described here
 

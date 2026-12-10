@@ -4,8 +4,8 @@ Storage Extension allows you to add a secondary storage device to your ctrlX usi
 
 The device variants ctrlX CORE X3plus, X5 and X7 can be ordered with an 80 GB SSD memory extension module. This extension module is listed under its fixed system name e.g. "nvme1n1p1" for the X7, and "nvme0n1p1" for the X3plus and X5.
 
->!!! warning
-> External media mounted as storage extension is fully encrypted with dmcrypt and bound to this device. Removing the external medium will require a complete reformat before it can be used again. This reformatting process will permanently delete all data on the medium.
+!!! warning
+    External media mounted as storage extension is fully encrypted with dmcrypt and bound to this device. Removing the external medium will require a complete reformat before it can be used again. This reformatting process will permanently delete all data on the medium.
 
 If a data transfer is required, please see documentation of [Data exchange](data-exchange.md).
 

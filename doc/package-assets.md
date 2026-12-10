@@ -845,7 +845,7 @@ It is also necessary to define the base path to the certificate storage in the s
 
 Contains configurations for specific rexroth apps
 
-!!! Exmaple
+!!! example
     ```json
       "apps": {
         "rexroth-remoteagent": {
@@ -994,7 +994,7 @@ The definition of dashboardWidgetExtension object
 |**initialSize**|reference to dashboardWidgetSize object|
 |**minSize**    |object, which references to dashboardWidgetSize object|
 |**maxSize**    |object, which references to dashboardWidgetSize object|
-|**permissions**|array of string, list of permissions to view or interact with the widget, exmaple: <br> - ["rexroth-deviceadmin.package-manager.r","rexroth-deviceadmin.package-manager.rw"]|
+|**permissions**|array of string, list of permissions to view or interact with the widget, example: <br> - ["rexroth-deviceadmin.package-manager.r","rexroth-deviceadmin.package-manager.rw"]|
 |**categories** |array of string, list of categories the widget is displayed, example: <br> - ["System","Other Category"]|
 |**i18n**       |string, i18n tag, see [language files](#language files) and [translation](#translation)|
 

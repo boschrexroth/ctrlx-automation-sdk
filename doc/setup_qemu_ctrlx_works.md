@@ -8,13 +8,14 @@ In most cases, no additional software is required besides ctrlX WORKS and Px Pro
 
 ## Check the Internet Connection
 
-> !!! important: An internet connection is required to create and set up the App Build Environment (QEMU VM).
-
-If your Windows host is behind a **Corporate Proxy**, you have to install [Px Proxy](px.md), first.
+!!! important
+    An internet connection is required to create and set up the App Build Environment (QEMU VM).
+    If your Windows host is behind a **Corporate Proxy**, you have to install [Px Proxy](px.md), first.
 
 ### AI-assisted Px Proxy setup
 
-> !!! info AI-assisted Px Proxy setup using skill [install-pxproxy](ai.md#install-pxproxy).
+!!! info 
+    AI-assisted Px Proxy setup using skill [install-pxproxy](ai.md#install-pxproxy).
 
 You can test the connection by opening this link: [Ubuntu LTS](https://cloud-images.ubuntu.com/releases/). If the page loads and shows Ubuntu Server cloud images, the connection is working.
 
@@ -38,7 +39,8 @@ Select **App Build Environments** in the sidebar of ctrlX WORKS. The list of ava
 * Select **Use HTTP and HTTPS proxy on localhost:3128**, if your Windows host is behind a **Corporate Proxy** and [Px Proxy](px.md) is already running.
 * Create the environment with **OK**. To cancel, click **Cancel**.
 
-> !!! important: The new environment uses the default user account **USER: boschrexroth** and **PASSWORD: boschrexroth**.
+!!! important
+    The new environment uses the default user account **USER: boschrexroth** and **PASSWORD: boschrexroth**.
 
 ### Start an App Build Environment (QEMU VM)
 
@@ -54,7 +56,8 @@ After starting the environment, it is better not to work directly in the console
 
 ### AI-assisted SSH setup
 
-> !!! info AI-assisted SSH setup using skill [setup-ssh](ai.md#setup-ssh).
+!!! 
+    info AI-assisted SSH setup using skill [setup-ssh](ai.md#setup-ssh).
 
 ### Manual SSH setup
 
@@ -139,7 +142,8 @@ If the setup is correct, no password is required. Otherwise, enter **boschrexrot
 
 ### AI-assisted installation
 
-> !!! info AI-assisted SDK setup using skill [install-sdk](ai.md#install-sdk).
+!!! info 
+    AI-assisted SDK setup using skill [install-sdk](ai.md#install-sdk).
 
 ### Manual installation 
 See [README](https://github.com/boschrexroth/ctrlx-automation-sdk/blob/main/README.md).
@@ -150,13 +154,15 @@ See [README](https://github.com/boschrexroth/ctrlx-automation-sdk/blob/main/READ
 * If your public key is not contained in `~/.ssh/authorized_keys`, you will be asked for a password.
 * If the login is successful, the shutdown command is sent and the environment stops safely.
 
-> !!! important: Do not stop the environment by clicking the close icon in the title bar of the console window. This can damage the file system of the environment.
+!!! important 
+    Do not stop the environment by clicking the close icon in the title bar of the console window. This can damage the file system of the environment.
 
 #### Change an App Build Environment (QEMU VM)
 
 If the environment is **Offline**, click the **Pencil** icon to open the configuration page.
 
-> !!! important: After the environment is created, the settings **Storage location** and **Use HTTP...** cannot be changed.
+!!! important 
+    After the environment is created, the settings **Storage location** and **Use HTTP...** cannot be changed.
 
 #### Delete an App Build Environment (QEMU VM)
 

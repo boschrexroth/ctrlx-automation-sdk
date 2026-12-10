@@ -41,7 +41,8 @@ You need a [GitHub](https://github.com/) account. Visit [GitHub Copilot settings
 
 3. Ensure that the agent has internet connectivity.
 
-    > !!! info If your Windows host is not behind a **Corporate proxy**, skip this step.
+    !!! info
+        If your Windows host is not behind a **Corporate proxy**, skip this step.
 
     + Download [Px Proxy](https://github.com/genotrance/px/releases) (select **Show all assets** and download latest `px-v*windows-amd64.zip`), then extract it.
 
