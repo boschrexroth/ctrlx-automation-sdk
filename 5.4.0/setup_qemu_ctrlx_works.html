@@ -3207,14 +3207,16 @@
 <p>From the ctrlX WORKS user interface, you can start, stop, or delete each environment. You can also open an SSH session to log in to it.</p>
 <p>In most cases, no additional software is required besides ctrlX WORKS and Px Proxy.</p>
 <h2 id="check-the-internet-connection">Check the Internet Connection<a class="headerlink" href="#check-the-internet-connection" title="Permanent link">&para;</a></h2>
-<blockquote>
-<p>!!! important: An internet connection is required to create and set up the App Build Environment (QEMU VM).</p>
-</blockquote>
-<p>If your Windows host is behind a <strong>Corporate Proxy</strong>, you have to install <a href="px.html">Px Proxy</a>, first.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>An internet connection is required to create and set up the App Build Environment (QEMU VM).
+If your Windows host is behind a <strong>Corporate Proxy</strong>, you have to install <a href="px.html">Px Proxy</a>, first.</p>
+</div>
 <h3 id="ai-assisted-px-proxy-setup">AI-assisted Px Proxy setup<a class="headerlink" href="#ai-assisted-px-proxy-setup" title="Permanent link">&para;</a></h3>
-<blockquote>
-<p>!!! info AI-assisted Px Proxy setup using skill <a href="ai.html#install-pxproxy">install-pxproxy</a>.</p>
-</blockquote>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>AI-assisted Px Proxy setup using skill <a href="ai.html#install-pxproxy">install-pxproxy</a>.</p>
+</div>
 <p>You can test the connection by opening this link: <a href="https://cloud-images.ubuntu.com/releases/">Ubuntu LTS</a>. If the page loads and shows Ubuntu Server cloud images, the connection is working.</p>
 <h2 id="install-the-app-build-environment-qemu-vm-function-in-ctrlx-works">Install the App Build Environment (QEMU VM) Function in ctrlX WORKS<a class="headerlink" href="#install-the-app-build-environment-qemu-vm-function-in-ctrlx-works" title="Permanent link">&para;</a></h2>
 <p>During the ctrlX WORKS setup, select the function <strong>ctrlX CORE App Build Environment</strong>.</p>
@@ -3231,9 +3233,10 @@
 <li>Select <strong>Use HTTP and HTTPS proxy on localhost:3128</strong>, if your Windows host is behind a <strong>Corporate Proxy</strong> and <a href="px.html">Px Proxy</a> is already running.</li>
 <li>Create the environment with <strong>OK</strong>. To cancel, click <strong>Cancel</strong>.</li>
 </ul>
-<blockquote>
-<p>!!! important: The new environment uses the default user account <strong>USER: boschrexroth</strong> and <strong>PASSWORD: boschrexroth</strong>.</p>
-</blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The new environment uses the default user account <strong>USER: boschrexroth</strong> and <strong>PASSWORD: boschrexroth</strong>.</p>
+</div>
 <h3 id="start-an-app-build-environment-qemu-vm">Start an App Build Environment (QEMU VM)<a class="headerlink" href="#start-an-app-build-environment-qemu-vm" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Start the environment by clicking the play icon (<strong>&gt;</strong>).</li>
@@ -3245,9 +3248,8 @@
 <h2 id="ssh-access-to-app-build-environment-qemu-vm">SSH access to App Build Environment (QEMU VM)<a class="headerlink" href="#ssh-access-to-app-build-environment-qemu-vm" title="Permanent link">&para;</a></h2>
 <p>After starting the environment, it is better not to work directly in the console. Instead, use SSH for normal development work. This makes development easier, especially when combined with the Visual Studio Code extension <a href="https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh">Remote - SSH</a>.</p>
 <h3 id="ai-assisted-ssh-setup">AI-assisted SSH setup<a class="headerlink" href="#ai-assisted-ssh-setup" title="Permanent link">&para;</a></h3>
-<blockquote>
-<p>!!! info AI-assisted SSH setup using skill <a href="ai.html#setup-ssh">setup-ssh</a>.</p>
-</blockquote>
+<p>!!! 
+    info AI-assisted SSH setup using skill <a href="ai.html#setup-ssh">setup-ssh</a>.</p>
 <h3 id="manual-ssh-setup">Manual SSH setup<a class="headerlink" href="#manual-ssh-setup" title="Permanent link">&para;</a></h3>
 <p>To connect by SSH, either click the connection link for the environment in ctrlX WORKS or use <code>ssh.exe</code> in a Windows command prompt. If you have not changed the port number, the command looks like this:</p>
 <div class="highlight"><pre><span></span><code><span class="w">    </span>ssh.exe<span class="w"> </span>-p<span class="w"> </span><span class="m">10022</span><span class="w"> </span>boschrexroth@127.0.0.1
@@ -3307,9 +3309,10 @@
 <p>If the setup is correct, no password is required. Otherwise, enter <strong>boschrexroth</strong>.</p>
 <h2 id="install-the-ctrlx-automation-sdk">Install the ctrlX AUTOMATION SDK<a class="headerlink" href="#install-the-ctrlx-automation-sdk" title="Permanent link">&para;</a></h2>
 <h3 id="ai-assisted-installation">AI-assisted installation<a class="headerlink" href="#ai-assisted-installation" title="Permanent link">&para;</a></h3>
-<blockquote>
-<p>!!! info AI-assisted SDK setup using skill <a href="ai.html#install-sdk">install-sdk</a>.</p>
-</blockquote>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>AI-assisted SDK setup using skill <a href="ai.html#install-sdk">install-sdk</a>.</p>
+</div>
 <h3 id="manual-installation">Manual installation<a class="headerlink" href="#manual-installation" title="Permanent link">&para;</a></h3>
 <p>See <a href="https://github.com/boschrexroth/ctrlx-automation-sdk/blob/main/README.md">README</a>.</p>
 <h4 id="stop-an-app-build-environment-qemu-vm">Stop an App Build Environment (QEMU VM)<a class="headerlink" href="#stop-an-app-build-environment-qemu-vm" title="Permanent link">&para;</a></h4>
@@ -3318,14 +3321,16 @@
 <li>If your public key is not contained in <code>~/.ssh/authorized_keys</code>, you will be asked for a password.</li>
 <li>If the login is successful, the shutdown command is sent and the environment stops safely.</li>
 </ul>
-<blockquote>
-<p>!!! important: Do not stop the environment by clicking the close icon in the title bar of the console window. This can damage the file system of the environment.</p>
-</blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Do not stop the environment by clicking the close icon in the title bar of the console window. This can damage the file system of the environment.</p>
+</div>
 <h4 id="change-an-app-build-environment-qemu-vm">Change an App Build Environment (QEMU VM)<a class="headerlink" href="#change-an-app-build-environment-qemu-vm" title="Permanent link">&para;</a></h4>
 <p>If the environment is <strong>Offline</strong>, click the <strong>Pencil</strong> icon to open the configuration page.</p>
-<blockquote>
-<p>!!! important: After the environment is created, the settings <strong>Storage location</strong> and <strong>Use HTTP...</strong> cannot be changed.</p>
-</blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>After the environment is created, the settings <strong>Storage location</strong> and <strong>Use HTTP...</strong> cannot be changed.</p>
+</div>
 <h4 id="delete-an-app-build-environment-qemu-vm">Delete an App Build Environment (QEMU VM)<a class="headerlink" href="#delete-an-app-build-environment-qemu-vm" title="Permanent link">&para;</a></h4>
 <p>If the environment is <strong>Offline</strong>, you can delete it by clicking the <strong>Waste Bin</strong> icon. This removes the entire folder.</p>
 

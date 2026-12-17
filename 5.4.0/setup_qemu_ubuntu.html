@@ -3046,13 +3046,11 @@
 <h2 id="installation-on-windows">Installation on Windows<a class="headerlink" href="#installation-on-windows" title="Permanent link">&para;</a></h2>
 <h3 id="qemu-on-windows">QEMU on Windows<a class="headerlink" href="#qemu-on-windows" title="Permanent link">&para;</a></h3>
 <p>Download and install the latest version of QEMU for Windows from <a href="https://qemu.weilnetz.de/w64/">https://qemu.weilnetz.de/w64/</a>.</p>
-<blockquote>
 <div class="admonition important">
 <p class="admonition-title">Important</p>
+<p>Add the QEMU installation folder to the system PATH environment variable.
+See <a href="https://www.java.com/en/download/help/path.html">How do I set or change the PATH system variable?</a></p>
 </div>
-<p>Add the QEMU installation folder to the system PATH environment variable.</p>
-<p>See <a href="https://www.java.com/en/download/help/path.html">How do I set or change the PATH system variable?</a></p>
-</blockquote>
 <h3 id="install-windows-hypervisor-platform">Install Windows Hypervisor Platform<a class="headerlink" href="#install-windows-hypervisor-platform" title="Permanent link">&para;</a></h3>
 <p>We recommend enabling <strong>Windows Hypervisor Platform</strong>:</p>
 <ul>
@@ -3115,9 +3113,10 @@ You can do this by running the following script:</p>
 <div class="codehilite"><pre><span></span><code>-netdev user,id=eth0,hostfwd=tcp::10022-:22,hostfwd=tcp::502-:502
 </code></pre></div>
 
-<blockquote>
-<p>!!! Important: From the host computer, you can connect to the VM over SSH using <strong>127.0.0.1:10022</strong>.</p>
-</blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>From the host computer, you can connect to the VM over SSH using <strong>127.0.0.1:10022</strong>.</p>
+</div>
 <p>For the first connection in Visual Studio Code, enter <strong>ssh -p 10022 boschrexroth@127.0.0.1</strong>. The password is <strong>boschrexroth</strong>.</p>
 <h3 id="shutdown">Shutdown<a class="headerlink" href="#shutdown" title="Permanent link">&para;</a></h3>
 <p>It is important to shut down the <strong>QEMU VM</strong> correctly. Use the VM console and run the following command:</p>
@@ -3126,9 +3125,10 @@ You can do this by running the following script:</p>
 
 <h2 id="qemu-virtual-machine-networking">QEMU Virtual Machine Networking<a class="headerlink" href="#qemu-virtual-machine-networking" title="Permanent link">&para;</a></h2>
 <p>QEMU creates a virtual network between the host operating system and the Virtual Machine.</p>
-<blockquote>
-<p>!!! important: This virtual network is visible only to the Virtual Machine, not to the host operating system.</p>
-</blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>This virtual network is visible only to the Virtual Machine, not to the host operating system.</p>
+</div>
 <p>QEMU also provides a gateway, a DNS server, and an optional SMB server for the VM.</p>
 <p>By default, this virtual network uses the subnet 10.0.2.0/24. From the QEMU VM's point of view, the following IP addresses are assigned:</p>
 <ul>

@@ -2820,9 +2820,10 @@
 <p>For more information, see <a href="https://github.com/genotrance/px">Px Proxy</a>.</p>
 <h2 id="install-px-proxy">Install Px Proxy<a class="headerlink" href="#install-px-proxy" title="Permanent link">&para;</a></h2>
 <h3 id="ai-assisted-installation">AI-assisted installation<a class="headerlink" href="#ai-assisted-installation" title="Permanent link">&para;</a></h3>
-<blockquote>
-<p>!!! info AI-assisted Px Proxy setup using skill <a href="ai.html#install-pxproxy">install-pxproxy</a>.</p>
-</blockquote>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>AI-assisted Px Proxy setup using skill <a href="ai.html#install-pxproxy">install-pxproxy</a>.</p>
+</div>
 <h3 id="manual-installation">Manual Installation<a class="headerlink" href="#manual-installation" title="Permanent link">&para;</a></h3>
 <ol>
 <li>Open the <a href="https://github.com/genotrance/px/releases/">Releases</a> page.</li>
@@ -2838,14 +2839,15 @@
 <ol>
 <li>Run <code>px-start.bat</code> manually before starting your <strong>App Build Environment (QEMU VM)</strong>. Alternatively, you can install Px Proxy as a Windows service. Follow the instructions in <a href="ai.html">AI Agents setup</a>.</li>
 </ol>
-<blockquote>
 <div class="admonition important">
 <p class="admonition-title">Important</p>
-</div>
 <p>Px Proxy provides HTTP and HTTPS access through the default port <strong>3128</strong>. If this port is already in use on the host, you can change it in <code>px.ini</code>. You must also change the port in the VM. See <a href="setup_qemu_ubuntu.html">Setup a QEMU VM</a> and <a href="setup_windows_virtualbox_ubuntu.html">Setup a VirtualBox VM</a>.</p>
-</blockquote>
+</div>
 <h2 id="details-proxy-configuration-on-the-app-build-environment-qemu-vm">Details: Proxy configuration on the App Build Environment (QEMU VM)<a class="headerlink" href="#details-proxy-configuration-on-the-app-build-environment-qemu-vm" title="Permanent link">&para;</a></h2>
-<p>!!! info If you create the App Build Environment (QEMU VM) with option <strong>Use HTTP and HTTPS proxy on localhost:3128</strong>, the proxy configuration is set up automatically.</p>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>If you create the App Build Environment (QEMU VM) with option <strong>Use HTTP and HTTPS proxy on localhost:3128</strong>, the proxy configuration is set up automatically.</p>
+</div>
 <p>The address <code>10.0.2.2</code> is the host computer's IP address from the VM's point of view. See also <a href="setup_qemu_ubuntu.html#qemu-virtual-machine-networking">QEMU Virtual Machine Networking</a>.</p>
 <p>The proxy URL is stored in the App Build Environment (QEMU VM) proxy configuration:</p>
 <ul>

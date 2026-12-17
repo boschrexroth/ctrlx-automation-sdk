@@ -2843,12 +2843,10 @@
 <p>Like the <strong>App Build Environment</strong>, a ctrlX CORE<sup>virtual</sup> can be connected through port forwarding configured in ctrlX WORKS. When the ctrlX CORE<sup>virtual</sup> starts, an internal QEMU instance provides this port forwarding.</p>
 <p><img alt="ctrlX with port forwarding" src="images/ctrlx-sdk-port-forwarding.png" /></p>
 <p>In the image above, port 12345 is used for C++ remote debugging. This port must also be configured for forwarding in ctrlX WORKS.</p>
-<blockquote>
 <div class="admonition important">
 <p class="admonition-title">Important</p>
-</div>
 <p>If port 8443 on the host computer is forwarded to the default HTTPS port 443 on the ctrlX CORE, add <code>sslport=8443</code> to the TCP connection string.</p>
-</blockquote>
+</div>
 <p>The connection string then ends with <strong>?sslport=8443</strong>:</p>
 <div class="codehilite"><pre><span></span><code><span class="nl">tcp</span><span class="p">:</span><span class="c1">//boschrexroth:boschrexroth@10.0.2.0?sslport=8443</span>
 </code></pre></div>
